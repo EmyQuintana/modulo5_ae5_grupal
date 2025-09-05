@@ -1,0 +1,50 @@
+/* Import Google Font */
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Header Section */
+.header-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1611270418597-a6c77f4b7271?q=80&w=2070&auto=format&fit=crop') no-repeat center center;
+    background-size: cover;
+    min-height: 60vh; /* Aumenta la altura del encabezado */
+}
+
+/* Custom Button Styles */
+.btn-primary {
+    background-color: #28a745; /* Verde ecológico */
+    border-color: #28a745;
+    padding: 12px 30px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+    transform: translateY(-2px); /* Efecto sutil al pasar el mouse */
+}
+
+/* Section Titles */
+h2 {
+    font-weight: 700;
+    color: #343a40; /* Gris oscuro */
+}
+
+/* Navbar Customization */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Form Styling */
+#formulario-retiro {
+    border: 1px solid #dee2e6;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* Badges for status in table */
+.badge {
+    font-size: 0.9em;
+    padding: 0.5em 0.75em;
+}

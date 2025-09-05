@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECO-ELECTRÓNICOS - Reciclaje Moderno</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                ♻️ ECO-ELECTRÓNICOS
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#info">Nuestro Servicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#formulario-retiro">Agendar Retiro</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#historial">Historial</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="header-section text-white text-center d-flex align-items-center justify-content-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Recicla hoy, salva el mañana.</h1>
+            <p class="lead">Gestionamos tus aparatos electrónicos en desuso de forma rápida, segura y responsable con el medio ambiente.</p>
+        </div>
+    </header>
+
+    <div class="container my-5">
+        <section id="info" class="mb-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="display-6">¿Cómo funciona nuestro servicio?</h2>
+                    <p class="text-muted">En ECO-ELECTRÓNICOS, simplificamos el proceso de reciclaje. Ayúdanos a construir un futuro más sostenible en tres simples pasos:</p>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><strong>1. Agenda tu retiro:</strong> Completa el formulario con tus datos.</li>
+                        <li class="mb-2"><strong>2. Prepara tus artículos:</strong> Ten listos los aparatos que ya no usas.</li>
+                        <li class="mb-2"><strong>3. Nosotros nos encargamos:</strong> Pasamos por tu domicilio en la fecha acordada.</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6 text-center">
+                    
+
+[Image of recycling process infographic]
+
+                </div>
+            </div>
+        </section>
+
+        <section id="formulario-retiro" class="py-5 bg-light rounded-3">
+            <div class="container">
+                <h2 class="text-center mb-4">Agenda tu Retiro Ahora</h2>
+                <form class="row g-3 needs-validation" novalidate>
+                    <div class="col-md-6">
+                        <label for="nombre" class="form-label">Nombre</label>
+                        <input type="text" class="form-control" id="nombre" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="apellido" class="form-label">Apellido</label>
+                        <input type="text" class="form-control" id="apellido" required>
+                    </div>
+                    <div class="col-md-8">
+                        <label for="email" class="form-label">Correo Electrónico</label>
+                        <input type="email" class="form-control" id="email" required>
+                    </div>
+                    <div class="col-md-4">
+                        <label for="telefono" class="form-label">Teléfono</label>
+                        <input type="tel" class="form-control" id="telefono">
+                    </div>
+                    <div class="col-12">
+                        <label for="direccion" class="form-label">Dirección de Retiro</label>
+                        <input type="text" class="form-control" id="direccion" required>
+                    </div>
+                     <div class="col-md-6">
+                        <label for="fecha-retiro" class="form-label">Fecha deseada</label>
+                        <input type="date" class="form-control" id="fecha-retiro" required>
+                    </div>
+                    <div class="col-12">
+                        <label for="descripcion-articulos" class="form-label">Describe los artículos a reciclar</label>
+                        <textarea class="form-control" id="descripcion-articulos" rows="3"></textarea>
+                    </div>
+                    <div class="col-12 text-center">
+                        <button class="btn btn-primary btn-lg" type="submit">Enviar Solicitud</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section id="historial" class="mt-5">
+            <h2 class="text-center mb-4">Historial de Reciclajes (Ejemplo)</h2>
+            <div class="table-responsive">
+                <table class="table table-hover table-striped">
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col"># Solicitud</th>
+                            <th scope="col">Cliente</th>
+                            <th scope="col">Fecha Retiro</th>
+                            <th scope="col">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>101</td>
+                            <td>Ana González</td>
+                            <td>2025-08-15</td>
+                            <td><span class="badge bg-success">Completado</span></td>
+                        </tr>
+                        <tr>
+                            <td>102</td>
+                            <td>Luis Pérez</td>
+                            <td>2025-08-18</td>
+                            <td><span class="badge bg-success">Completado</span></td>
+                        </tr>
+                        <tr>
+                            <td>103</td>
+                            <td>Carla Soto</td>
+                            <td>2025-09-05</td>
+                            <td><span class="badge bg-info">En ruta</span></td>
+                        </tr>
+                        <tr>
+                            <td>104</td>
+                            <td>Mario Fernández</td>
+                            <td>2025-09-10</td>
+                            <td><span class="badge bg-warning text-dark">Pendiente</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        <p>&copy; 2025 ECO-ELECTRÓNICOS. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
